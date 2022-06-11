@@ -1,59 +1,68 @@
-Sajian per Takaran:
+## Sajian Takaran
 
-Loi seorang penjual Bandana vintage Online yang mengantarkan daganganya ke tempat salah seorang kolektor bernama Sari. Dalam transaksi yang bersifat COD (cash on delivery) ini Loi berharap bisa menjual sebanyak mungkin bandana karena Ia tau, Sari adalah seorang pelangan yang boros. Diluar dugaan Loi ternyata Sari memborong semua Bandana yang Ia bawa namun dengan sebuah syarat dirinya mau mengikat Sari dengan semua bandana yang ada.
+[Loi]() adalah seorang penjual online [BANDANA]() vintage yang mengantarkan dagangannya ke tempat salah satu pembelinya, yaitu seorang kolektor [BANDANA]() yang bernama [Sari](). Dalam transaksi yang bersifat COD (cash on delivery) ini, [Loi]() berharap bisa menjual sebanyak mungkin [BANDANA]() yang dibawanya, karena [Loi]() tahu bahwa [Sari]() adalah seorang pelanggan yang royal. Di luar dugaan [Loi](), ternyata [Sari]() memborong semua [BANDANA]() yang dibawanya, tapi dengan sebuah syarat, yaitu dirinya harus mau mengikat [Sari]() dengan semua [BANDANA]() yang ada.
 
-Takaran Penyajian:
+## Takaran Penyajian
 
-Actress:
-* Rezza Lellyana S
+### Aktris - Aktor
+* Rezza Lellyana S.
 * Satria Bela Insani
 * Teddy Ferian
 * Abra
 
-Director & Script Writer
+### Sutradara
 * Suwar Kainde
 
-Producer
+### Penulis Naskah
+* Suwar Kainde
+
+### Produser
 * Suwar Kainde
 * Prof. NOTA
 
-Director of Photograph
+### Sinematografer
 * Bayu Paktuwa
 
-Production Design
+### Desain Produksi
 * Redo Nomadore
 
-Editor
+### Editor
 * Abdul Razzaq
 
-Music
+### Musik
 * Eri Rukmana
 * Ando Loekito
 
-Ass. Producer & Ass. Director
+### Asisten Sutradara
 * Ellyana P Nandinanti
 
-Make Up & Wardrobe
+### Asisten Produser
+* Ellyana P Nandinanti
+
+### Penata Rias
 * Nabila Syavira
 
-Gaffer
+### Penata Busana
+* Nabila Syavira
+
+### Penata Cahaya
 * Rizki Zulkifli
 
-Sound Post Production
-* Ando Loekito
-
-Sound Location
+### Penata Suara
 * Nurdin Firmansyah
 * Ferry AW
 
-Clepper
+### Penata Suara Pasca Produksi
+* Ando Loekito
+
+### Clapper
 * Yusuf Ichsan 
 
-Cathering
+### Seksi Konsumsi
 * Priceca AM
 * All Hail The King
 
-Behind The Scene 
+### Di Balik Layar
 * Qembones
 
 ...
